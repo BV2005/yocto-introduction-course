@@ -1,0 +1,31 @@
+== file ==
+hello:         ELF 64-bit LSB pie executable, ARM aarch64, version 1 (SYSV), dynamically linked, interpreter /lib/ld-linux-aarch64.so.1, BuildID[sha1]=78669a952591fceff2f22df00533cbf8b51eba86, for GNU/Linux 3.7.0, not stripped
+libmessage.so: ELF 64-bit LSB shared object, ARM aarch64, version 1 (SYSV), dynamically linked, BuildID[sha1]=e668a59047f492fc36bc7a59e0a522e126bc9b92, not stripped
+== NEEDED / RUNPATH (hello) ==
+ 0x0000000000000001 (NEEDED)             Shared library: [libmessage.so]
+ 0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]
+ 0x000000000000001d (RUNPATH)            Library runpath: [$ORIGIN]
+== SONAME (libmessage.so) ==
+ 0x000000000000000e (SONAME)             Library soname: [libmessage.so]
+== dynamic symbols (hello) ==
+     0: 0000000000000000     0 NOTYPE  LOCAL  DEFAULT  UND 
+     3: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND __libc_start_main@GLIBC_2.34 (2)
+     4: 0000000000000000     0 NOTYPE  WEAK   DEFAULT  UND _ITM_deregisterTMCloneTable
+     5: 0000000000000000     0 FUNC    WEAK   DEFAULT  UND __cxa_finalize@GLIBC_2.17 (3)
+     6: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND print_message
+     7: 0000000000000000     0 NOTYPE  WEAK   DEFAULT  UND __gmon_start__
+     8: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND abort@GLIBC_2.17 (3)
+     9: 0000000000000000     0 NOTYPE  WEAK   DEFAULT  UND _ITM_registerTMCloneTable
+     0: 0000000000000000     0 NOTYPE  LOCAL  DEFAULT  UND 
+    64: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND __libc_start_main@GLIBC_2.34
+    65: 0000000000000000     0 NOTYPE  WEAK   DEFAULT  UND _ITM_deregisterTMCloneTable
+    68: 0000000000000000     0 FUNC    WEAK   DEFAULT  UND __cxa_finalize@GLIBC_2.17
+    73: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND print_message
+    75: 0000000000000000     0 NOTYPE  WEAK   DEFAULT  UND __gmon_start__
+    77: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND abort@GLIBC_2.17
+    85: 0000000000000000     0 NOTYPE  WEAK   DEFAULT  UND _ITM_registerTMCloneTable
+== dynamic symbols (libmessage.so) ==
+     6: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND puts@GLIBC_2.17 (2)
+     8: 0000000000000600    12 FUNC    GLOBAL DEFAULT   11 print_message
+    64: 0000000000000600    12 FUNC    GLOBAL DEFAULT   11 print_message
+    66: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND puts@GLIBC_2.17
