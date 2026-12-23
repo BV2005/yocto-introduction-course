@@ -1,0 +1,10 @@
+/mnt:
+bcm2711-rpi-4-b.dtb
+config.txt
+fixup4.dat
+overlays
+start4.elf
+u-boot.bin
+
+/mnt/overlays:
+disable-bt.dtbo

@@ -1,0 +1,129 @@
+Script started on 2026-12-23 16:20:24+00:00 [COMMAND="qemu-system-aarch64 -M virt -cpu cortex-a57 -m 1G -nic none -nographic -bios build-qemu/u-boot.bin" TERM="xterm-256color" TTY="/dev/pts/0" COLUMNS="120" LINES="30"]
+
+
+U-Boot 2024.10 (Dec 23 2026 - 16:12:13 +0000)
+
+DRAM:  1 GiB
+Core:  51 devices, 14 uclasses, devicetree: board
+Flash: 64 MiB
+Loading Environment from Flash... *** Warning - bad CRC, using default environment
+
+In:    serial,usbkbd
+Out:   serial,vidconsole
+Err:   serial,vidconsole
+No USB controllers found
+Net:   No ethernet found.
+[?25h
+starting USB...
+No USB controllers found
+Hit any key to stop autoboot:  2  1  0 
+Scanning for bootflows in all bootdevs
+Seq  Method       State   Uclass    Part  Name                      Filename
+---  -----------  ------  --------  ----  ------------------------  ----------------
+Scanning global bootmeth 'efi_mgr':
+7[r[999;999H[6n8No EFI system partition
+No EFI system partition
+Failed to persist EFI variables
+Missing TPMv2 device for EFI_TCG_PROTOCOL
+Missing RNG device for EFI_RNG_PROTOCOL
+Scanning bootdev 'fw-cfg@9020000.bootdev':
+fatal: no kernel available
+No USB controllers found
+scanning bus for devices...
+No ethernet found.
+No more bootdevs
+---  -----------  ------  --------  ----  ------------------------  ----------------
+(0 bootflows, 0 valid)
+=> version
+U-Boot 2024.10 (Dec 23 2026 - 16:12:13 +0000)
+
+=> bdinfo
+boot_params = 0x0000000000000000
+DRAM bank   = 0x0000000000000000
+-> start    = 0x0000000040000000
+-> size     = 0x0000000040000000
+flashstart  = 0x0000000000000000
+flashsize   = 0x0000000004000000
+flashoffset = 0x000000000010b1c0
+baudrate    = 115200 bps
+relocaddr   = 0x000000007f6c6000
+reloc off   = 0x000000007f6c6000
+Build       = 64-bit
+current eth = unknown
+eth-1addr   = (not set)
+IP addr     = <NULL>
+fdt_blob    = 0x000000007e585d90
+new_fdt     = 0x000000007e585d90
+fdt_size    = 0x0000000000100000
+lmb_dump_all:
+ memory.cnt = 0x1 / max = 0x10
+ memory[0]	[0x40000000-0x7fffffff], 0x40000000 bytes flags: 0
+ reserved.cnt = 0x1 / max = 0x10
+ reserved[0]	[0x7d55c000-0x7fffffff], 0x02aa4000 bytes flags: 0
+devicetree  = board
+arch_number = 0x0000000000000000
+TLB addr    = 0x000000007ffe0000
+irq_sp      = 0x000000007e585d80
+sp start    = 0x000000007e585d80
+Early malloc usage: 598 / 2000
+=> 
+boot_params = 0x0000000000000000
+DRAM bank   = 0x0000000000000000
+-> start    = 0x0000000040000000
+-> size     = 0x0000000040000000
+flashstart  = 0x0000000000000000
+flashsize   = 0x0000000004000000
+flashoffset = 0x000000000010b1c0
+baudrate    = 115200 bps
+relocaddr   = 0x000000007f6c6000
+reloc off   = 0x000000007f6c6000
+Build       = 64-bit
+current eth = unknown
+eth-1addr   = (not set)
+IP addr     = <NULL>
+fdt_blob    = 0x000000007e585d90
+new_fdt     = 0x000000007e585d90
+fdt_size    = 0x0000000000100000
+lmb_dump_all:
+ memory.cnt = 0x1 / max = 0x10
+ memory[0]	[0x40000000-0x7fffffff], 0x40000000 bytes flags: 0
+ reserved.cnt = 0x1 / max = 0x10
+ reserved[0]	[0x7d55c000-0x7fffffff], 0x02aa4000 bytes flags: 0
+devicetree  = board
+arch_number = 0x0000000000000000
+TLB addr    = 0x000000007ffe0000
+irq_sp      = 0x000000007e585d80
+sp start    = 0x000000007e585d80
+Early malloc usage: 598 / 2000
+=> 
+boot_params = 0x0000000000000000
+DRAM bank   = 0x0000000000000000
+-> start    = 0x0000000040000000
+-> size     = 0x0000000040000000
+flashstart  = 0x0000000000000000
+flashsize   = 0x0000000004000000
+flashoffset = 0x000000000010b1c0
+baudrate    = 115200 bps
+relocaddr   = 0x000000007f6c6000
+reloc off   = 0x000000007f6c6000
+Build       = 64-bit
+current eth = unknown
+eth-1addr   = (not set)
+IP addr     = <NULL>
+fdt_blob    = 0x000000007e585d90
+new_fdt     = 0x000000007e585d90
+fdt_size    = 0x0000000000100000
+lmb_dump_all:
+ memory.cnt = 0x1 / max = 0x10
+ memory[0]	[0x40000000-0x7fffffff], 0x40000000 bytes flags: 0
+ reserved.cnt = 0x1 / max = 0x10
+ reserved[0]	[0x7d55c000-0x7fffffff], 0x02aa4000 bytes flags: 0
+devicetree  = board
+arch_number = 0x0000000000000000
+TLB addr    = 0x000000007ffe0000
+irq_sp      = 0x000000007e585d80
+sp start    = 0x000000007e585d80
+Early malloc usage: 598 / 2000
+=> QEMU: Terminated
+
+Script done on 2026-12-23 16:21:15+00:00 [COMMAND_EXIT_CODE="0"]
